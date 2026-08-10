@@ -1,3 +1,5 @@
+
+
 # Project Overview
 This repository provides an implementation of the `chatrepair` approach and our experiment results. The folder structure outlined below helps to organize the project components for ease of use.
 
@@ -70,7 +72,7 @@ Edit the `constants.py` file to configure your OpenAI API key and base URL.
 You can execute the script using the following command:
 
 ```bash
-python main.py [first_argument] [second_argument] [third_argument]
+python3 main.py [first_argument] [second_argument] [third_argument]
 ```
 
 - **First Argument**:
